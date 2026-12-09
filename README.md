@@ -40,7 +40,6 @@ The Laboratory of Veterinary Bioinformatics (LBI) specializes in the development
 <p align="center">
   <img src="https://img.shields.io/github/followers/LBIVeterinary?label=Followers&style=social" />
   <img src="https://img.shields.io/github/stars/LBIVeterinary?label=Stars&style=social" />
-  <img src="https://img.shields.io/github/search/LBIVeterinary/LBIVeterinary?label=Repositories&style=social" />
 </p>
 
 ---
